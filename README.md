@@ -8,5 +8,4 @@ Project overview: A grade calculator for IPT2.
 - Partner A: Crecelyn Cuanan
 - Partner B: (shaila-dev)
 
-Team description: We build a simple grade calculator to practice Git collaboration.
-
+Team description: We practice Git branching, pull requests, and merge conflicts.
