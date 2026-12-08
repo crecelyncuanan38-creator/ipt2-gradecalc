@@ -8,4 +8,4 @@ Project overview: A grade calculator for IPT2.
 - Partner A: Crecelyn Cuanan
 - Partner B: (shaila-dev)
 
-Team description: We use branches and pull requests to work together.
+Team description: We use branches and pull requests to practice Git collaboration and resolve merge conflicts.
