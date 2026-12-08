@@ -46,6 +46,6 @@ def test_remark_boundaries(grade, expected):
 def test_invalid_scores(prelim, midterm, finals):
     with pytest.raises(ValueError):
         compute_final_grade(prelim, midterm, finals)
-        def test_passing_grade_example():
+def test_passing_grade_example():
     assert compute_final_grade(75, 75, 75) == pytest.approx(75.0)
     assert remark(75) == "PASSED"
