@@ -49,3 +49,5 @@ def test_invalid_scores(prelim, midterm, finals):
 def test_passing_grade_example():
     assert compute_final_grade(75, 75, 75) == pytest.approx(75.0)
     assert remark(75) == "PASSED"
+def test_temporary_failure():
+    assert 1 == 0
